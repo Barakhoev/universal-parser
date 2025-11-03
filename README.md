@@ -78,9 +78,3 @@ python send_telegram_send.py report.html
    - title, tool, severity, file, line, detail, link
 2. Обновите `detect_format` чтобы он распознавал новые файлы по имени/контенту.
 3. Тестируйте на реальном примере и добавьте его в `samples/`.
-
-## Что я могу ещё сделать (по запросу)
-- Добавить парсеры для Trivy, Snyk, Checkmarx, Coverlet, PHPUnit, Cobertura и т.д.
-- Добавить экспорт в PDF/Markdown/Excel.
-- Настроить реальную отправку в Slack/Telegram/SMTP и протестировать (потребуются ваши креды или временные тестовые токены).
-- Добавить интерактивную таблицу с фильтрацией (DataTables) и разворачиваемыми деталями.
