@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<OWASPZAPReport>
+  <site name="http://example.com">
+    <alerts>
+      <alertitem>
+        <alert>Cross Site Scripting</alert>
+        <riskdesc>High (3)</riskdesc>
+        <uri>http://example.com/search?q=&lt;script&gt;</uri>
+        <desc>XSS found</desc>
+      </alertitem>
+    </alerts>
+  </site>
+</OWASPZAPReport>

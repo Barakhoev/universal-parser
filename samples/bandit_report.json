@@ -1,0 +1,11 @@
+{
+  "results": [
+    {
+      "test_name": "assert_used",
+      "issue_severity": "MEDIUM",
+      "filename": "app.py",
+      "line_number": 45,
+      "issue_text": "Use of assert detected"
+    }
+  ]
+}

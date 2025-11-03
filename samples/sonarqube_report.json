@@ -1,0 +1,12 @@
+{
+  "issues": [
+    {
+      "message": "Null pointer deref",
+      "severity": "MAJOR",
+      "component": "src/app.py",
+      "line": 120,
+      "rule": "python:S2259",
+      "url": "http://sonar.local/project/issue/1"
+    }
+  ]
+}

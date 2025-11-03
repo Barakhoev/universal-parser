@@ -1,0 +1,39 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<title>Универсальный репорт — сводка</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+h1 { color: #333; }
+table { border-collapse: collapse; width: 100%; margin-top: 12px; }
+th, td { border: 1px solid #ddd; padding: 8px; font-size: 13px; }
+th { background: #f2f2f2; text-align: left; }
+.summary { margin-top: 10px; padding: 10px; border: 1px solid #eee; background: #fafafa; }
+img.chart { max-width: 600px; display: block; margin: 8px 0; }
+</style>
+</head>
+<body>
+<h1>Универсальный репортер — сводка</h1>
+<div class="summary">
+<p><strong>Всего найдено:</strong> {{TOTAL}}</p>
+<p><strong>Сгенерировано:</strong> {{GENERATED_AT}}</p>
+<pre>{{SUMMARY_JSON}}</pre>
+</div>
+
+<h2>Графики</h2>
+<div>
+<img class="chart" src="{{CHART_BY_TOOL}}" alt="by_tool"/>
+<img class="chart" src="{{CHART_BY_SEV}}" alt="by_sev"/>
+</div>
+
+<h2>Детали найденных проблем</h2>
+<table>
+<thead><tr><th>Заголовок</th><th>Инструмент</th><th>Серьезность</th><th>Файл/URI</th><th>Строка</th><th>Исходник отчёта</th></tr></thead>
+<tbody>
+{{TABLE_ROWS}}
+</tbody>
+</table>
+</body>
+</html>

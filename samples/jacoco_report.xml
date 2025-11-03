@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<report name="Example">
+  <counter type="LINE" missed="10" covered="90"/>
+  <counter type="BRANCH" missed="2" covered="98"/>
+</report>
